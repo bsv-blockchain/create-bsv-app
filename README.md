@@ -1,15 +1,7 @@
-# @bsv/app is deprecated
+# Retired repository
 
-The supported BSV application CLI, starter catalogue, generated examples, and maintained complete-example registry now live in [`bsv-blockchain/ts-stack`](https://github.com/bsv-blockchain/ts-stack/tree/main/packages/helpers/create-bsv-app) under the unscoped package name [`create-bsv-app`](https://www.npmjs.com/package/create-bsv-app).
+Development has moved to [packages/helpers/create-bsv-app](https://github.com/bsv-blockchain/ts-stack/tree/main/packages/helpers/create-bsv-app) in TS Stack. The supported CLI is published on npm as [create-bsv-app](https://www.npmjs.com/package/create-bsv-app). Existing users of the deprecated @bsv/app wrapper can switch to the maintained CLI.
 
-Use the new command immediately:
+This repository preserves the historical source, releases and discussions. Direct new contributions to the maintained source linked above.
 
-```bash
-npx create-bsv-app new my-app --starter full-stack --yes
-```
-
-Existing `npx @bsv/app ...` invocations print this deprecation notice and forward their arguments to `create-bsv-app`. There is no separate template registry here anymore. Convo was retired and is not included in the unified catalogue.
-
-See the [create-bsv-app documentation](https://github.com/bsv-blockchain/ts-stack/tree/main/packages/helpers/create-bsv-app#readme) for generated React/Express starters, the inherited example catalogue, add mode, config files, and the local browser UI.
-
-This repository is archived and retained only for package history and the redirect release.
+[README before retirement](https://github.com/bsv-blockchain/create-bsv-app/blob/e719e37fa1e6c7dadfdca7863d48bfb38224e0b7/README.md)
